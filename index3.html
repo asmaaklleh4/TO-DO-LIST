@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"> 
+    <link rel="stylesheet" href="style1.css">
+    <title>To-Do List App</title>
+</head>
+<body >
+     <div class="Container w-full min-h-[100vh] bg-radial from-[#153677] to-[#4e085f] p-[10px]">
+        <div class="todo-app w-full max-w-[540px] h-auto bg-white mt-[100px] mx-auto mb-[20px] pt-[40px] px-[30px] pb-[70px] rounded-xl " >
+            <h2 class="text-[#002765] font-bold flex items-center mb-[20px] ">TO-Do List <img src="2490402.png" class="w-[30px] ml-[10px] "></h2>
+            <div class="row flex items-center justify-between bg-[#edeef0] rounded-2xl pl-[20px] mb-[25px]">
+                <input type="text" id="input-box" placeholder="Add your text" class="outline-none flex bg-transparent p-[10px] text-[14px] rounded-3xl">
+                <button onclick="addTask()" class="border-none outline-none py-[16px] px-[50px] bg-[#ff5945] text-white text-[16px] cursor-pointer rounded-3xl">Add</button>
+            </div>
+             <ul id="list-container">
+                <!-- <li class="relative pl-[45px] pr-[50px] py-[12px] list-none text-[17px] select-none cursor-pointer
+               before:content-[''] before:absolute before:w-[28px] before:h-[28px] before:rounded-full 
+               before:border-2 before:border-gray-300 before:top-[10px] before:left-[8px]
+               before:flex before:items-center before:justify-center before:text-white before:text-sm before:font-bold
+               [&.checked]:text-[#555] [&.checked]:line-through 
+               [&.checked]:before:bg-[#ff5945] [&.checked]:before:border-[#ff5945] [&.checked]:before:content-['\2713']">
+        Task 1
+    </li>
+                <li class="relative pl-[45px] pr-[50px] py-[12px] list-none text-[17px] select-none cursor-pointer
+               before:content-[''] before:absolute before:w-[28px] before:h-[28px] before:rounded-full 
+               before:border-2 before:border-gray-300 before:top-[10px] before:left-[8px]
+               before:flex before:items-center before:justify-center before:text-white before:text-sm before:font-bold
+               [&.checked]:text-[#555] [&.checked]:line-through 
+               [&.checked]:before:bg-[#ff5945] [&.checked]:before:border-[#ff5945] [&.checked]:before:content-['\2713']">
+        Task 1
+    </li>
+                <li class="relative pl-[45px] pr-[50px] py-[12px] list-none text-[17px] select-none cursor-pointer
+               before:content-[''] before:absolute before:w-[28px] before:h-[28px] before:rounded-full 
+               before:border-2 before:border-gray-300 before:top-[10px] before:left-[8px]
+               before:flex before:items-center before:justify-center before:text-white before:text-sm before:font-bold
+               [&.checked]:text-[#555] [&.checked]:line-through 
+               [&.checked]:before:bg-[#ff5945] [&.checked]:before:border-[#ff5945] [&.checked]:before:content-['\2713']">
+        Task 1
+    </li> -->
+                
+            </ul> 
+        </div>
+     </div>
+<script src="index3.js"></script>
+</body>
+</html>
